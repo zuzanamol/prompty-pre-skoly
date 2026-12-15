@@ -1,8 +1,12 @@
 # Vytvorenie vlastných pokynov pre učiteľa
 
+## O čom to je
+
+Prompt ChatGPT Edu krátkym rozhovorom zistí, ako učiteľ pracuje, aké materiály najčastejšie pripravuje a ako má odpovedať. Na konci vytvorí text vlastných pokynov, ktorý môže učiteľ skopírovať a vložiť do nastavení alebo použiť na začiatku nového rozhovoru.
+
 ## Prompt
 
-```
+```text
 Chcem si prispôsobiť ChatGPT tak, aby mi pri práci učiteľa odpovedal
 spôsobom, ktorý mi vyhovuje. Pomôž mi vytvoriť moje vlastné pokyny.
 
@@ -101,3 +105,29 @@ mám pred použitím skontrolovať.
 
 Začni bodom 1.
 ```
+
+## Využitie v praxi
+
+- **ZŠ:** učiteľ pripraví vlastné pokyny podľa predmetu, veku žiakov a preferovaného spôsobu prípravy pracovných listov, kvízov či hodnotení.
+- **SŠ:** učiteľ nastaví podrobnejšie pravidlá pre prípravu projektov, poznámok, komunikácie s triedou a rozlišovanie zadania od riešenia.
+
+## Ako na to
+
+1. Skopírujte celý prompt a vložte ho do ChatGPT Edu.
+2. Povedzte ChatGPT, čo už o vás vie alebo že o vás zatiaľ nič nepozná.
+3. Odpovedajte postupne na otázky, upravte ponúknuté pravidlá odpovedí a skontrolujte hotový text pokynov.
+
+## Čo potrebujete
+
+- Účet ChatGPT Edu
+- Informácie o vašej učiteľskej práci, cieľoch a preferenciách
+
+## Autor
+
+Zuzka Molčanová, EDU špecialistka, Aricoma
+
+## História verzií
+
+| Verzia | Dátum | Poznámka |
+|---|---|---|
+| 1.0 | 15. 12. 2026 | Prvé zverejnenie |
