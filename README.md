@@ -15,6 +15,8 @@ Pred použitím si výsledok skontrolujte a prispôsobte. Do promptov nevkladajt
 
 Samostatná sekcia pre učiteľov, ktorí chcú z ChatGPT Edu vyťažiť viac. Nájdete tu prompty na konkrétne úlohy aj texty, ktoré si môžete pridať medzi vlastné pokyny alebo do iných nastavení ChatGPT Edu.
 
+### Prispôsobenie
+
 - [Vytvorenie vlastných pokynov pre učiteľa](prompty/chatgpt-edu/vlastne-pokyny-pre-ucitela.md)
 - [Vytvorenie krátkych vlastných pokynov z dostupných informácií](prompty/chatgpt-edu/kratke-vlastne-pokyny.md)
 
