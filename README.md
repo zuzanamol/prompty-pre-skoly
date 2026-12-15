@@ -20,7 +20,7 @@ Samostatná sekcia pre učiteľov, ktorí chcú z ChatGPT Edu vyťažiť viac. N
 - [Vytvorenie vlastných pokynov pre učiteľa](prompty/chatgpt-edu/vlastne-pokyny-pre-ucitela.md)
 - [Vytvorenie krátkych vlastných pokynov z dostupných informácií](prompty/chatgpt-edu/kratke-vlastne-pokyny.md)
 
-## Microsoft Copilot
+## Microsoft 365 Copilot
 
 ### Microsoft Forms
 
