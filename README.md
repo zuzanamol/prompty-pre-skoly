@@ -15,9 +15,6 @@ Pred použitím si výsledok skontrolujte a prispôsobte. Do promptov nevkladajt
 
 Samostatná sekcia pre učiteľov, ktorí chcú z ChatGPT Edu vyťažiť viac. Nájdete tu prompty na konkrétne úlohy aj texty, ktoré si môžete pridať medzi vlastné pokyny alebo do iných nastavení ChatGPT Edu.
 
-- [Prehľad ChatGPT Edu](prompty/chatgpt-edu-akademia/README.md)
-- [Vlastné pokyny: ChatGPT Edu ako pedagogický asistent](prompty/chatgpt-edu-akademia/vlastne-pokyny-pedagogicky-asistent.md)
-
 ## Microsoft Copilot
 
 ### Microsoft Forms
