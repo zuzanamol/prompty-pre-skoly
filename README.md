@@ -11,14 +11,12 @@ Vitajte v zbierke promptov pre učiteľov a školy. Nájdete tu jednoduché zada
 
 Pred použitím si výsledok skontrolujte a prispôsobte. Do promptov nevkladajte osobné ani citlivé údaje o žiakoch.
 
-## ChatGPT Edu Akadémia
+## ChatGPT Edu
 
 Samostatná sekcia pre učiteľov, ktorí chcú z ChatGPT Edu vyťažiť viac. Nájdete tu prompty na konkrétne úlohy aj texty, ktoré si môžete pridať medzi vlastné pokyny alebo do iných nastavení ChatGPT Edu.
 
-- [Prehľad ChatGPT Edu Akadémie](prompty/chatgpt-edu-akademia/README.md)
+- [Prehľad ChatGPT Edu](prompty/chatgpt-edu-akademia/README.md)
 - [Vlastné pokyny: ChatGPT Edu ako pedagogický asistent](prompty/chatgpt-edu-akademia/vlastne-pokyny-pedagogicky-asistent.md)
-
-Materiály môžete upraviť podľa svojej školy, predmetu a spôsobu práce. Odpovede AI vždy odborne skontrolujte a nepridávajte osobné ani citlivé údaje o žiakoch.
 
 ## Microsoft Copilot
 

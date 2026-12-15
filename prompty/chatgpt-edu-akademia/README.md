@@ -1,4 +1,4 @@
-# ChatGPT Edu Akadémia
+# ChatGPT Edu
 
 Praktická knižnica pre učiteľov, ktorí chcú ChatGPT Edu využívať zmysluplne a podľa svojich potrieb. Nájdete tu dve skupiny materiálov:
 
@@ -18,6 +18,6 @@ Praktická knižnica pre učiteľov, ktorí chcú ChatGPT Edu využívať zmyslu
 
 Výstupy ChatGPT Edu sú návrhy, nie náhrada odborného úsudku učiteľa. Pred použitím ich skontrolujte, najmä faktickú správnosť, primeranosť veku a súlad s cieľmi vyučovania. Nevkladajte osobné ani citlivé údaje o žiakoch.
 
-## Príspevky do Akadémie
+## Príspevky
 
 Každý materiál by mal jasne uvádzať, čo pomáha vyriešiť, komu je určený, kam sa text vkladá a ktoré časti si má učiteľ prispôsobiť. Pridajte aj krátky príklad použitia a upozornenia na kontrolu výstupu alebo ochranu údajov, ak sú relevantné.
