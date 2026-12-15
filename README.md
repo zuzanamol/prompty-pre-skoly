@@ -20,7 +20,7 @@ Samostatná sekcia pre učiteľov, ktorí chcú z ChatGPT Edu vyťažiť viac. N
 
 Materiály môžete upraviť podľa svojej školy, predmetu a spôsobu práce. Odpovede AI vždy odborne skontrolujte a nepridávajte osobné ani citlivé údaje o žiakoch.
 
-## Prompty podľa nástroja
+## Microsoft Copilot
 
 ### Microsoft Forms
 
